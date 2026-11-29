@@ -547,3 +547,4 @@
 2026-11-24T18:59:22 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043
 2026-11-25T17:15:00 https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security
 2026-11-25T18:09:06 https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+2026-11-29T18:15:41 https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception
