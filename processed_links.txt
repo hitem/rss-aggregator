@@ -541,3 +541,5 @@
 2026-12-03T02:34:26 https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor
 2026-12-03T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459
 2026-12-03T17:00:00 https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026
+2026-12-07T23:42:36 https://techcommunity.microsoft.com/t5/microsoft-purview-blog/managing-classification-exceptions-in-exchange-dlp/ba-p/4571550
+2026-12-08T00:17:54 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-december-2026/ba-p/4580099
