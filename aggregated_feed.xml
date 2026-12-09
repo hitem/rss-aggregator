@@ -3,7 +3,7 @@
     <title>RSS Aggregator Feed</title>
     <link>https://hitem.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Microsoft blogs</description>
-    <lastBuildDate>Tue, 08 Dec 2026 20:50:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:05:53 GMT</lastBuildDate>
   <item><title>Monthly news -  February 2026</title><link>https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</link><pubDate>Tue, 03 Feb 2026 11:36:55 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</guid><description>Microsoft DefenderMonthly news - February 2026 Edition
 This is our monthly "What's new" blog post, summarizing product updates and various new assets we released over the past month across our Defender products. In this edition, we are looking at all the goodness from January 2026. Defender for Cloud has its own Monthly News post, have a look here.&#160;
 &#128640; New Virtual Ninja Show episode:
@@ -1316,5 +1316,8 @@ Summary: Azure Compute Spot plus is now in public preview, offering a more predi
 Introduction&#160;
 On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code.&#160;
 We strongly recommend that customers apply the latest .NET Framework security update to the servers hosting their own ASP.NET applicat...</description></item><item><title>ClickFix campaign targets crypto users with AI coding agent</title><link>https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</link><pubDate>Tue, 08 Dec 2026 19:31:32 +0000</pubDate><guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151281</guid><description>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.
-The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.</description></item></channel>
+The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.</description></item><item><title>Least-privilege device visibility in Microsoft Purview</title><link>https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218</link><pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218</guid><description>A help desk engineer needs to check whether a device is onboarded. An endpoint operations team wants to review configuration status. A security analyst needs to understand whether a device has received its DLP policies.
+These are visibility tasks. They shouldn't require the same access used to administer compliance settings.
+We've introduced read-only device visibility in Microsoft Purview in preview, and we'll make it available to everyone over the coming weeks.
+This capability expands the existing Microsoft Purview View-Only Device Management role to provide read-only access to device inform...</description></item></channel>
 </rss>

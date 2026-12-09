@@ -542,3 +542,4 @@
 2026-12-08T00:17:54 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-december-2026/ba-p/4580099
 2026-12-08T19:31:32 https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent
 2026-12-08T20:30:37 https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf/ba-p/4580359
+2026-12-09T06:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218
