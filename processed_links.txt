@@ -1,6 +1,3 @@
-2025-12-09T21:51:04 https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/demystifying-ai-security-posture-management/ba-p/4473734
-2025-12-10T06:30:28 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/bulk-device-tagging-in-mde-powershell-api-approach/ba-p/4476664
-2025-12-10T09:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-community/security-guidance-series-caf-4-0-understanding-threat-from/ba-p/4473211
 2025-12-10T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-november-2025/ba-p/4352577
 2025-12-11T13:46:27 https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/breaking-down-security-silos-microsoft-defender-for-cloud/ba-p/4474487
 2025-12-11T15:38:23 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/what-s-new-in-microsoft-sentinel-december-2025/ba-p/4477063
@@ -546,3 +543,4 @@
 2026-12-09T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize/ba-p/4580424
 2026-12-09T18:35:20 https://techcommunity.microsoft.com/t5/microsoft-security-community/microsoft-sentinel-connector-builder-agent-in-vs-code-is-now/ba-p/4578134
 2026-12-09T21:27:12 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046
+2026-12-10T03:57:41 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/isolating-ai-agent-code-execution-with-azure-container-apps/ba-p/4580819
