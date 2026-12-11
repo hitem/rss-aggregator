@@ -1,4 +1,3 @@
-2025-12-10T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-november-2025/ba-p/4352577
 2025-12-11T13:46:27 https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/breaking-down-security-silos-microsoft-defender-for-cloud/ba-p/4474487
 2025-12-11T15:38:23 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/what-s-new-in-microsoft-sentinel-december-2025/ba-p/4477063
 2025-12-12T10:46:35 https://techcommunity.microsoft.com/t5/microsoft-defender-for-endpoint/sensor-disconnection-notifications-with-microsoft-defender-for/ba-p/4375517
@@ -544,3 +543,6 @@
 2026-12-09T18:35:20 https://techcommunity.microsoft.com/t5/microsoft-security-community/microsoft-sentinel-connector-builder-agent-in-vs-code-is-now/ba-p/4578134
 2026-12-09T21:27:12 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046
 2026-12-10T03:57:41 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/isolating-ai-agent-code-execution-with-azure-container-apps/ba-p/4580819
+2026-12-10T14:31:12 https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359
+2026-12-10T20:37:18 https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424
+2026-12-11T00:24:48 https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166
