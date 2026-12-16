@@ -1,5 +1,3 @@
-2025-12-16T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/synced-passkeys-and-high-assurance-account-recovery/ba-p/3627343
-2025-12-16T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/efficiently-process-high-volume-logs-and-optimize-costs-with/ba-p/4478110
 2025-12-17T09:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-community/security-guidance-series-caf-4-0-threat-hunting-from-detection/ba-p/4473216
 2025-12-17T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/surfing-the-ai-wave-manage-govern-and-protect-ai-agents-with/ba-p/2464407
 2025-12-18T07:01:19 https://techcommunity.microsoft.com/t5/azure-network-security-blog/application-layer-ddos-protection-using-the-http-ddos-ruleset-in/ba-p/4479030
@@ -548,3 +546,5 @@
 2026-12-15T17:19:58 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060
 2026-12-15T18:20:49 https://techcommunity.microsoft.com/t5/microsoft-security-community/ai-agents-are-your-new-insiders-you-can-now-see-what-they-can/ba-p/4581144
 2026-12-15T19:15:00 https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026
+2026-12-16T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-perception-blog/extend-agentic-security-into-your-workflows-with-the-new/ba-p/4582081
+2026-12-16T18:00:00 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104
