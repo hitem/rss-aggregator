@@ -548,3 +548,6 @@
 2026-12-16T18:00:00 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104
 2026-12-17T04:06:15 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/from-sentinel-analytics-rules-to-defender-custom-detections/ba-p/4583140
 2026-12-17T14:51:00 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/calculate-security-copilot-scu-usage/ba-p/4578788
+2026-12-17T19:02:01 https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399
+2026-12-17T21:07:16 https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd
+2026-12-17T21:21:02 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492
