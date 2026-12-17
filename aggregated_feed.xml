@@ -3,7 +3,7 @@
     <title>RSS Aggregator Feed</title>
     <link>https://hitem.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Microsoft blogs</description>
-    <lastBuildDate>Thu, 17 Dec 2026 10:29:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:54:16 GMT</lastBuildDate>
   <item><title>Monthly news -  February 2026</title><link>https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</link><pubDate>Tue, 03 Feb 2026 11:36:55 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</guid><description>Microsoft DefenderMonthly news - February 2026 Edition
 This is our monthly "What's new" blog post, summarizing product updates and various new assets we released over the past month across our Defender products. In this edition, we are looking at all the goodness from January 2026. Defender for Cloud has its own Monthly News post, have a look here.&#160;
 &#128640; New Virtual Ninja Show episode:
@@ -1358,5 +1358,14 @@ Today, we are excited to announce the public preview of Azure Government support
 Rather than switching between tools, manually coordinating investigations, or transferring findings into tickets, teams can start with a security objective. The right Perception playbook is selected; specialized security agents carry out the work, and actionable findings are returned directly into workflows.
 Put agentic security to ...</description></item><item><title>From Sentinel Analytics Rules to Defender Custom Detections</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/from-sentinel-analytics-rules-to-defender-custom-detections/ba-p/4583140</link><pubDate>Thu, 17 Dec 2026 04:06:15 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/from-sentinel-analytics-rules-to-defender-custom-detections/ba-p/4583140</guid><description>The problem: paying twice for the same telemetry
 Many organisations that onboarded Microsoft Sentinel to the Microsoft Defender portal still ingest Defender XDR Advanced Hunting tables such as DeviceProcessEvents, DeviceNetworkEvents and EmailEvents into their Log Analytics workspace. Often the main reason is detection dependency: years of Sentinel analytics rules are written against those tables, and stopping ingestion would break them.
-In an Integrated SOC (ISOC) model, detections run where the data lives. Defender telemetry is queried natively by Defender custom detections, and Sentinel foc...</description></item></channel>
+In an Integrated SOC (ISOC) model, detections run where the data lives. Defender telemetry is queried natively by Defender custom detections, and Sentinel foc...</description></item><item><title>Calculate Security Copilot SCU Usage</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/calculate-security-copilot-scu-usage/ba-p/4578788</link><pubDate>Thu, 17 Dec 2026 14:51:00 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/calculate-security-copilot-scu-usage/ba-p/4578788</guid><description>Before you start
+
+Export or download the Security Copilot usage workbook as an .xlsx file. This is the usage monitoring report you can download from the standalone portal. Export Usage Dashboard data.
+For meaningful results, export the usage monitoring excel file using a starting date the beginning of the month you are currently, and end date the day you are running the script.
+Create a folder located in C:\ called SCPUsageDashboard.
+Know the monthly allocated SCUs for the reporting period.
+
+To calculate this, use the following rule:
+
+For each 1000 E5 or E7 licenses you have, you are entitled ...</description></item></channel>
 </rss>
