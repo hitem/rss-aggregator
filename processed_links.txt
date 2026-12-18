@@ -1,4 +1,3 @@
-2025-12-18T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/microsoft-defender-experts-disrupt-jasper-sleet-s-insider-access/ba-p/4478112
 2025-12-19T14:01:47 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/call-to-action-migrate-your-classic-alert-trigger-automations-to/ba-p/4479137
 2025-12-19T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/securing-the-ai-era-starts-with-identity/ba-p/4478952
 2025-12-22T14:07:59 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/automating-windows-server-licensing-benefits-with-azure-arc/ba-p/4469345
@@ -550,3 +549,7 @@
 2026-12-17T19:02:01 https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399
 2026-12-17T21:07:16 https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd
 2026-12-17T21:21:02 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492
+2026-12-18T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978
+2026-12-18T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-exposure/attackers-don-t-take-holidays-3-security-resolutions-for-2027/ba-p/4583400
+2026-12-18T17:00:00 https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography
+2026-12-18T17:00:00 https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code
