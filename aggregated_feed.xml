@@ -3,7 +3,7 @@
     <title>RSS Aggregator Feed</title>
     <link>https://hitem.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Microsoft blogs</description>
-    <lastBuildDate>Fri, 18 Dec 2026 19:14:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:41:10 GMT</lastBuildDate>
   <item><title>Monthly news -  February 2026</title><link>https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</link><pubDate>Tue, 03 Feb 2026 11:36:55 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</guid><description>Microsoft DefenderMonthly news - February 2026 Edition
 This is our monthly "What's new" blog post, summarizing product updates and various new assets we released over the past month across our Defender products. In this edition, we are looking at all the goodness from January 2026. Defender for Cloud has its own Monthly News post, have a look here.&#160;
 &#128640; New Virtual Ninja Show episode:
@@ -1377,5 +1377,32 @@ Microsoft Threat Intelligence tracks nation-state and criminal groups adopting a
 Same ...</description></item><item><title>Accelerating the transition to stronger cryptography</title><link>https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</link><pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate><guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151497</guid><description>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.
 The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.</description></item><item><title>MDASH helps teams strengthen cryptography in source code</title><link>https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</link><pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate><guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/?p=151480</guid><description>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.
 The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.</description></item><item><title>Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite</title><link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978</link><pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978</guid><description>Welcome to Part 1 of our holiday how-to series. First up: enforce least-privilege access. Year-end brings role changes, new projects, and contractors rolling off. Each change means a ticket and a manual grant, and old access often never gets removed. Microsoft's 2026 Secure Access report found 24% of security leaders cite misuse of excessive access permissions as a top cause of access incidents.
-Over the holidays, this three-part series shows you how to set up one Microsoft Entra Suite scenario per post, with a click-through demo and links to the docs for each step. Part 1 (this post) covers e...</description></item></channel>
+Over the holidays, this three-part series shows you how to set up one Microsoft Entra Suite scenario per post, with a click-through demo and links to the docs for each step. Part 1 (this post) covers e...</description></item><item><title>Creating an App ID-Scoped Purview DLP Policy and Rule with PowerShell</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with/ba-p/4584058</link><pubDate>Mon, 21 Dec 2026 06:15:06 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with/ba-p/4584058</guid><description>Prerequisites
+
+Requirement
+
+Guidance
+
+Purview licensing and billing
+
+Confirm the licensing and, where applicable for the Entra-registered app scenario, pay-as-you-go billing requirements for your tenant and integration.
+
+Permissions
+
+Use an account with permissions to create and manage Microsoft Purview DLP policies and rules in Security &amp; Compliance PowerShell.
+
+PowerShell module
+
+Install or update the ExchangeOnlineManagement module, which provides the connection used by Security &amp; Compliance PowerShell.
+
+Application details
+
+Collect the Entra application (client) ID and a recognizable displ...</description></item><item><title>Automating Purview Custom Sensitive Information Type Creation from CSV with PowerShell</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/automating-purview-custom-sensitive-information-type-creation/ba-p/4584050</link><pubDate>Mon, 21 Dec 2026 05:33:08 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/automating-purview-custom-sensitive-information-type-creation/ba-p/4584050</guid><description>Solution overview
+
+Import CSV columns: SITName, Description, PrimaryElement, SupportingElement, Proximity, and ConfidenceLevel.
+Validate mandatory values, duplicate SIT names, proximity, confidence values, and term length.
+Map Low, Medium, and High to the numeric confidence values used by the supplied script: 65, 75, and 85.
+Generate unique rule-package, publisher, entity, and processor identifiers.
+Build Entity, Pattern, IdMatch, Match, Keyword, and LocalizedStrings elements in an XML rule package.
+Optionally connect with Connect-IPPSSession and import the package using New-DlpSensitiveInform...</description></item></channel>
 </rss>
