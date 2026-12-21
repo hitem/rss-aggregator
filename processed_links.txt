@@ -553,3 +553,6 @@
 2026-12-18T17:00:00 https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code
 2026-12-21T05:33:08 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/automating-purview-custom-sensitive-information-type-creation/ba-p/4584050
 2026-12-21T06:15:06 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with/ba-p/4584058
+2026-12-21T16:48:41 https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks
+2026-12-21T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838
+2026-12-21T18:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-community/your-container-isn-t-a-cage-securing-ai-agents-on-kubernetes/ba-p/4583709
