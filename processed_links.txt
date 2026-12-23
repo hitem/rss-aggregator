@@ -560,3 +560,4 @@
 2026-12-22T17:57:10 https://techcommunity.microsoft.com/t5/microsoft-security-community/build-real-world-security-skills-with-new-security-skilling/ba-p/4583015
 2026-12-22T22:44:10 https://techcommunity.microsoft.com/t5/microsoft-perception-blog/benchmarking-microsoft-perception-for-agentic-pen-testing/ba-p/4573271
 2026-12-23T02:43:08 https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js
+2026-12-23T03:35:12 https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access
