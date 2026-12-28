@@ -562,3 +562,5 @@
 2026-12-23T03:35:12 https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access
 2026-12-23T16:27:28 https://techcommunity.microsoft.com/t5/microsoft-perception-blog/think-like-an-attacker-defend-proactively-with-red-team-agents/ba-p/4584621
 2026-12-23T22:22:29 https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
+2026-12-28T14:33:10 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874
+2026-12-28T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090
