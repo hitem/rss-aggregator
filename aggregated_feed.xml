@@ -3,7 +3,7 @@
     <title>RSS Aggregator Feed</title>
     <link>https://hitem.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Microsoft blogs</description>
-    <lastBuildDate>Mon, 28 Dec 2026 22:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:55:47 GMT</lastBuildDate>
   <item><title>Monthly news -  February 2026</title><link>https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</link><pubDate>Tue, 03 Feb 2026 11:36:55 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/monthly-news-february-2026/ba-p/4491826</guid><description>Microsoft DefenderMonthly news - February 2026 Edition
 This is our monthly "What's new" blog post, summarizing product updates and various new assets we released over the past month across our Defender products. In this edition, we are looking at all the goodness from January 2026. Defender for Cloud has its own Monthly News post, have a look here.&#160;
 &#128640; New Virtual Ninja Show episode:
@@ -1424,5 +1424,24 @@ The post Behind the prompts: What agentic attackers&#8217; own conversations rev
 Every prompt is a chance for data to leave. Employees paste confidential tables into chatbots, try AI apps IT never approved, and connect agents to tools nobody vetted. Microsoft's 2026 Secure Access report found that leaders attribute 70% of their access incidents to AI. Data exfiltration through AI models (21%) and prompt injection attacks (13%) were among the top AI incidents. Blocking AI outright can push the same work to ...</description></item><item><title>Full and Differential Backups on Secondary Replicas in SQL Server 2025</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874</link><pubDate>Mon, 28 Dec 2026 14:33:10 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874</guid><description>What changes in SQL Server 2025
 What changes in SQL Server 2025
 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-only full backups but not differential database backups. A copy-only full is useful for an ad hoc copy, it restores like a full backup but it neither becomes nor changes the differential base. The SQL Server 2025-specific guidance adds conventional full and differential backups on eligible secondary replicas.
-That opens a practical option. Use a secondary for your scheduled full backup and subsequent differentials. The differential still depends on...</description></item></channel>
+That opens a practical option. Use a secondary for your scheduled full backup and subsequent differentials. The differential still depends on...</description></item><item><title>Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture</title><link>https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/consent-management-under-india-s-dpdp-act-introduction/ba-p/4586028</link><pubDate>Tue, 29 Dec 2026 04:56:28 GMT</pubDate><guid isPermaLink="false">https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/consent-management-under-india-s-dpdp-act-introduction/ba-p/4586028</guid><description>Why this matters now
+For most Indian organizations, consent has so far meant a checkbox on a sign-up page and a link to a privacy policy. The Digital Personal Data Protection Act, 2023 (DPDP Act) changes that. Under the Act, consent is the main legal basis for processing personal data. It must be valid, it must be provable, and it must be easy to withdraw.
+The deadlines are now fixed. The DPDP Rules, 2025 were notified on 13 November 2025 and come into force in three stages:
+
+Stage
+
+Date
+
+What comes into force
+
+1
+
+13 Nov 2025
+
+Definitions and the Data Protection Board of India
+
+2
+
+13 Nov 2026
+...</description></item></channel>
 </rss>

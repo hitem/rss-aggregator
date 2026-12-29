@@ -1,4 +1,3 @@
-2025-12-29T09:00:00 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/understanding-windows-settings-uris-and-how-to-use-them-in/ba-p/4481486
 2025-12-29T23:21:32 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-sentinel-platform-audit-logs-and-where-to-find-them/ba-p/4481838
 2026-01-05T07:46:54 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/opnsense-firewall-as-network-virtual-appliance-nva-in-azure/ba-p/4472398
 2026-01-05T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/announcing-public-preview-uncovering-hidden-threats-with-the/ba-p/4475313
@@ -564,3 +563,4 @@
 2026-12-23T22:22:29 https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
 2026-12-28T14:33:10 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874
 2026-12-28T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090
+2026-12-29T04:56:28 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/consent-management-under-india-s-dpdp-act-introduction/ba-p/4586028
